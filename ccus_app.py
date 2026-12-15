@@ -50,7 +50,7 @@ with st.sidebar:
             "Surface Facilities",
             "Upload File",
         ],
-        icons=["house", "bar-chart", "tv", "calculator"],
+        icons=["house", "bar-chart", "tv", "calculator", "upload"],
     )
 
 # OPCION HOME
@@ -1313,7 +1313,9 @@ elif options == "Upload File":
         image_ejemplo2 = Image.open("resources/Plantilla_refineria_comas.png")
         st.image(image_ejemplo2)
         st.subheader("""Espacio para cargar sus datos.""")
-        file = st.file_uploader("Cargue su docmento csv:")
+        file = st.file_uploader("Cargue su documento CSV:")
+        if file is None:
+            st.stop()
         df = pd.read_csv(file, sep=',', encoding='latin-1')
         st.subheader("**Los datos cargados son:**")
         st.dataframe(df)
@@ -1373,7 +1375,9 @@ elif options == "Upload File":
         image_ejemplo2 = Image.open("resources/Plantilla_termo_comas.png")
         st.image(image_ejemplo2)
         st.subheader("""Espacio para cargar sus datos.""")
-        file = st.file_uploader("Cargue su docmento csv:")
+        file = st.file_uploader("Cargue su documento CSV:")
+        if file is None:
+            st.stop()
         df = pd.read_csv(file, sep=',', encoding='latin-1')
         st.subheader("**Los datos cargados son:**")
         st.dataframe(df)

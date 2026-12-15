@@ -1,8 +1,9 @@
-streamlit-option-menu==0.3.2
-pandas==1.4.3
-streamlit==1.11.1
-matplotlib==3.5.3
-pillow==9.2.0
-seaborn==0.11.2
-plotly==5.10.0
-sqlalchemy==1.4.40
+streamlit>=1.50,<2
+streamlit-option-menu==0.4.0
+pandas>=2.2.3,<3
+numpy>=1.26,<3
+matplotlib>=3.9,<4
+pillow>=11,<14
+seaborn==0.13.2
+plotly>=6,<8
+SQLAlchemy>=2.0.36,<2.2
